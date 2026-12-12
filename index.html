@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AdamMoneyhon — FinWorld • TechFlex • Enjoyments</title>
+  <link rel="icon" type="image/jpeg" href="assets/moneyhon-icon.jpg" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --forest-950: #06150e;
+      --forest-900: #0b2419;
+      --forest-800: #113223;
+      --aventurine: #34d399;
+      --mint: #6ee7b7;
+    }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #06150e;
+      color: #ecfdf5;
+    }
+    .glass-panel {
+      background: rgba(11, 36, 25, 0.82);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(52, 211, 153, 0.2);
+    }
+    .mint-glow {
+      box-shadow: 0 0 28px rgba(52, 211, 153, 0.14);
+    }
+    @media print {
+      body { background: #ffffff !important; color: #0b2419 !important; }
+      header, .no-print { display: none !important; }
+      .glass-panel { background: #ffffff !important; border: 1px solid #cbd5e1 !important; color: #0b2419 !important; }
+      .text-emerald-100, .text-emerald-200, .text-emerald-300, .text-\[\#6ee7b7\] { color: #0b2419 !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-emerald-400/30 selection:text-emerald-100">
+
+  <!-- Stationary Sticky Header -->
+  <header class="sticky top-0 z-40 border-b border-emerald-500/20 bg-[#06150e]/92 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center gap-3 sm:gap-4 px-3 py-2.5 sm:px-6">
+      <img
+        src="assets/moneyhon-icon.jpg"
+        alt="MoneyhonDollarSignIcon"
+        class="h-16 w-16 sm:h-[74px] sm:w-[74px] rounded-xl border border-emerald-400/45 object-cover shrink-0"
+      />
+      <div class="flex flex-col justify-between min-w-0 flex-1 gap-1">
+        <div class="text-lg sm:text-xl font-extrabold tracking-tight text-[#6ee7b7] leading-none truncate">
+          AdamMoneyhon
+        </div>
+        <div class="text-[9px] sm:text-xs font-medium text-emerald-200/80 leading-tight tracking-tight">
+          Westerville / Columbus, OH • Colorado Front Range
+        </div>
+        <div class="flex items-center gap-1 sm:gap-2 flex-wrap">
+          <a
+            href="https://adammoneyhon.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="whitespace-nowrap rounded-md border border-emerald-400/30 bg-[#0b2419] px-1.5 sm:px-2.5 py-0.5 text-[10px] sm:text-xs font-semibold text-emerald-200 hover:border-emerald-300 hover:bg-emerald-500/15 hover:text-white transition"
+          >
+            adammoneyhon.com
+          </a>
+          <a
+            href="https://gyrosynk.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="whitespace-nowrap rounded-md border border-emerald-400/30 bg-[#0b2419] px-1.5 sm:px-2.5 py-0.5 text-[10px] sm:text-xs font-semibold text-emerald-200 hover:border-emerald-300 hover:bg-emerald-500/15 hover:text-white transition"
+          >
+            gyrosynk.com
+          </a>
+          <button
+            id="header-email-btn"
+            type="button"
+            class="whitespace-nowrap rounded-md border border-emerald-400/40 bg-emerald-500/15 px-1.5 sm:px-2.5 py-0.5 text-[10px] sm:text-xs font-semibold text-[#6ee7b7] hover:bg-emerald-400 hover:text-[#06150e] transition"
+          >
+            Email
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Minimalist Hero with Clear-Sky TAVA Backdrop -->
+  <section class="relative overflow-hidden border-b border-emerald-500/20">
+    <div class="absolute inset-0">
+      <img
+        src="assets/tava-clear.jpg"
+        alt="TAVA Colorado granite monolith"
+        class="h-full w-full object-cover object-center opacity-45"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-[#06150e] via-[#0b2419]/88 to-[#06150e]/70"></div>
+    </div>
+
+    <div class="relative mx-auto max-w-6xl px-4 py-7 sm:px-6 sm:py-10">
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-none">
+        AdamMoneyhon
+      </h1>
+
+      <!-- Three Area Links: FinWorld • TechFlex • Enjoyments -->
+      <div class="mt-6 sm:mt-7 grid grid-cols-1 sm:grid-cols-3 gap-3.5 no-print" id="pillar-nav">
+        <button
+          type="button"
+          data-tab="finworld"
+          class="pillar-btn text-left rounded-2xl p-4 transition border bg-white/15 border-white shadow-[0_0_24px_rgba(255,255,255,0.16)]"
+        >
+          <div class="flex items-center justify-between">
+            <span class="pillar-title text-base font-extrabold text-white">FinWorld</span>
+            <span class="pillar-arrow text-xs font-semibold text-white">Resume →</span>
+          </div>
+          <p class="pillar-sub mt-1 text-xs text-white/85">Controllership, ASC 350-40, SEC &amp; Liquidity Reporting</p>
+        </button>
+
+        <button
+          type="button"
+          data-tab="techflex"
+          class="pillar-btn text-left rounded-2xl p-4 transition border bg-emerald-500/15 border-emerald-500/35 hover:border-emerald-400/70"
+        >
+          <div class="flex items-center justify-between">
+            <span class="pillar-title text-base font-extrabold text-[#6ee7b7]">TechFlex</span>
+            <span class="pillar-arrow text-xs font-semibold text-emerald-300">Systems →</span>
+          </div>
+          <p class="pillar-sub mt-1 text-xs text-emerald-100/80">GyroSynk Architecture, Play Store, Python &amp; AI</p>
+        </button>
+
+        <button
+          type="button"
+          data-tab="enjoyments"
+          class="pillar-btn text-left rounded-2xl p-4 transition border bg-emerald-500/15 border-emerald-500/35 hover:border-emerald-400/70"
+        >
+          <div class="flex items-center justify-between">
+            <span class="pillar-title text-base font-extrabold text-[#6ee7b7]">Enjoyments</span>
+            <span class="pillar-arrow text-xs font-semibold text-emerald-300">Field Notes →</span>
+          </div>
+          <p class="pillar-sub mt-1 text-xs text-emerald-100/80">TAVA, Backcountry, ESCE Van &amp; Horology</p>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Container -->
+  <main class="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
+
+    <!-- PILLAR 1: FINWORLD (Interactive Resume) -->
+    <section id="view-finworld" class="space-y-4">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold leading-tight text-white">FinWorld</h2>
+        <p class="text-sm sm:text-base font-bold text-[#6ee7b7] mt-0.5">Professional Experience</p>
+      </div>
+
+      <div class="flex items-center gap-2 no-print">
+        <input
+          id="resume-search"
+          type="text"
+          placeholder="Search roles, GAAP, Python, SAP..."
+          class="flex-1 min-w-0 rounded-xl border border-emerald-500/30 bg-[#0b2419]/90 px-3 py-1.5 text-xs sm:text-sm text-white placeholder-emerald-300/50 focus:border-emerald-400 focus:outline-none"
+        />
+        <button id="toggle-all-roles" type="button" class="whitespace-nowrap rounded-xl border border-emerald-500/30 bg-[#0b2419]/90 px-3 py-1.5 text-xs font-semibold text-emerald-300 hover:border-emerald-400/60 hover:text-emerald-200 transition shrink-0">
+          Expand / Collapse All
+        </button>
+      </div>
+      <p id="resume-match-count" class="hidden text-[11px] text-emerald-300/80"></p>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="lg:col-span-2 space-y-3">
+          <div id="experience-list" class="space-y-3"></div>
+        </div>
+
+        <aside class="space-y-6">
+          <div class="glass-panel rounded-2xl p-5 space-y-4">
+            <h2 class="text-lg font-bold text-white">Technical &amp; Accounting Stack</h2>
+            <div id="skills-container" class="space-y-4"></div>
+          </div>
+
+          <div class="glass-panel rounded-2xl p-5 space-y-3">
+            <h2 class="text-lg font-bold text-white">Education &amp; Credentials</h2>
+            <div class="space-y-3 text-sm">
+              <div class="rounded-xl bg-[#06150e]/80 p-3 border border-emerald-500/15">
+                <div class="font-semibold text-emerald-200">Franklin University</div>
+                <div class="text-xs text-emerald-100/80">B.S. in Accounting • 2017</div>
+              </div>
+              <div class="rounded-xl bg-[#06150e]/80 p-3 border border-emerald-500/15">
+                <div class="font-semibold text-emerald-200">Columbus State Community College</div>
+                <div class="text-xs text-emerald-100/80">Associate Degree in Accounting • 2011</div>
+              </div>
+              <div class="rounded-xl bg-[#06150e]/80 p-3 border border-emerald-500/15">
+                <div class="font-semibold text-emerald-200">Dublin Coffman High School</div>
+                <div class="text-xs text-emerald-100/80">Magna Cum Laude • 2002</div>
+              </div>
+              <div class="rounded-xl bg-emerald-500/10 p-3 border border-emerald-400/30">
+                <div class="font-semibold text-emerald-300">CPA Candidate (Active NTS)</div>
+                <div class="text-xs text-emerald-100/80">Ohio Society of CPAs (OSCPA) Member</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PILLAR 2: TECHFLEX (GyroSynk Architecture & Engineering) -->
+    <section id="view-techflex" class="hidden space-y-4">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold leading-tight text-white">GyroSynk</h2>
+        <p class="text-sm sm:text-base font-bold text-[#6ee7b7] mt-0.5">Architecture &amp; Entity Proof</p>
+      </div>
+
+      <div class="flex items-center gap-2 no-print">
+        <input
+          id="arch-search"
+          type="text"
+          placeholder="Search architecture, Next.js, Supabase..."
+          class="flex-1 min-w-0 rounded-xl border border-emerald-500/30 bg-[#0b2419]/90 px-3 py-1.5 text-xs sm:text-sm text-white placeholder-emerald-300/50 focus:border-emerald-400 focus:outline-none"
+        />
+        <button id="toggle-all-arch" type="button" class="whitespace-nowrap rounded-xl border border-emerald-500/30 bg-[#0b2419]/90 px-3 py-1.5 text-xs font-semibold text-emerald-300 hover:border-emerald-400/60 hover:text-emerald-200 transition shrink-0">
+          Expand / Collapse All
+        </button>
+      </div>
+      <p id="arch-match-count" class="hidden text-[11px] text-emerald-300/80"></p>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="lg:col-span-2 space-y-3" id="arch-layers-list"></div>
+
+        <aside class="space-y-6">
+          <div class="glass-panel rounded-2xl p-5 space-y-3">
+            <h3 class="text-lg font-bold text-white">Verified Entity &amp; IP</h3>
+            <ul class="space-y-2 text-sm text-emerald-100/90">
+              <li><span class="font-semibold text-emerald-300">Legal Entity:</span> GyroSynk LLC (Ohio Domestic LLC, Entity #5720793)</li>
+              <li><span class="font-semibold text-emerald-300">D-U-N-S Number:</span> 152970092 (Dun &amp; Bradstreet verified)</li>
+              <li><span class="font-semibold text-emerald-300">USPTO Trademark:</span> GYROSYNK Section 1(b), Serial #50236433 (Class 009 &amp; 042)</li>
+              <li><span class="font-semibold text-emerald-300">Web Domain:</span> <a href="https://gyrosynk.com" target="_blank" rel="noopener noreferrer" class="underline decoration-emerald-400/60 hover:text-white">gyrosynk.com</a></li>
+            </ul>
+          </div>
+
+          <div class="glass-panel rounded-2xl p-5 flex flex-col justify-between space-y-4 border-emerald-400/35">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between">
+                <h3 class="text-lg font-bold text-white">Google Play Store</h3>
+                <span class="rounded-full bg-emerald-400/20 px-2.5 py-0.5 text-xs font-semibold text-emerald-200">v0.70 Launch Prep</span>
+              </div>
+              <p class="text-sm text-emerald-100/80">
+                Android App Bundle (`.aab`) signed and staged for Google Play Organization release, paired with Capacitor iOS TestFlight packaging.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3">
+              <a
+                href="https://gyrosynk.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 rounded-xl bg-emerald-400 px-4 py-2 text-sm font-bold text-[#06150e] hover:bg-emerald-300 transition"
+              >
+                Visit gyrosynk.com ↗
+              </a>
+              <span class="text-xs text-emerald-300/80">Play Store direct URL linked upon v0.70 approval</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PILLAR 3: ENJOYMENTS & POSTINGS -->
+    <section id="view-enjoyments" class="hidden space-y-8">
+      <!-- Personal Pursuits Grid -->
+      <div class="space-y-4">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold leading-tight text-white">Enjoyments</h2>
+          <p class="text-sm sm:text-base font-bold text-[#6ee7b7] mt-0.5">Beyond the Ledger</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="glass-panel rounded-2xl p-5 space-y-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">Colorado</span>
+            <h3 class="text-lg font-bold text-white">TAVA &amp; High Altitude</h3>
+            <p class="text-sm text-emerald-100/80">Mountaineering, backcountry hiking, granite scrambles, and alpine camping</p>
+          </div>
+          <div class="glass-panel rounded-2xl p-5 space-y-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">Mobile Basecamp</span>
+            <h3 class="text-lg font-bold text-white">ESCE Van &amp; Mechanics</h3>
+            <p class="text-sm text-emerald-100/80">2024 Ford Transit T-250 AWD EcoBoost camper van build, off-grid systems, hands-on vehicle mechanics and crafting</p>
+          </div>
+          <div class="glass-panel rounded-2xl p-5 space-y-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">Precision &amp; Craft</span>
+            <h3 class="text-lg font-bold text-white">Horology, Heritage &amp; Sport</h3>
+            <p class="text-sm text-emerald-100/80">Vintage watch collecting, EnglishGermanScottishIrish ancestry, Formula 1, Columbus Crew</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Postings & Field Notes -->
+      <div class="space-y-5 pt-2 border-t border-emerald-500/20">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h3 class="text-xl font-bold text-white">Postings &amp; Field Notes</h3>
+            <p class="text-sm text-emerald-200/80">Writing on controllership, systems architecture, and life on the Front Range.</p>
+          </div>
+          <button id="open-post-modal" class="rounded-xl bg-emerald-400 px-4 py-2 text-sm font-bold text-[#06150e] hover:bg-emerald-300 transition shrink-0">
+            + New Posting
+          </button>
+        </div>
+
+        <div class="flex flex-wrap gap-2" id="post-category-filters">
+          <button data-cat="all" class="post-cat-btn rounded-lg px-3 py-1.5 text-xs font-semibold bg-emerald-400 text-[#06150e]">All</button>
+          <button data-cat="Architecture" class="post-cat-btn rounded-lg px-3 py-1.5 text-xs font-semibold bg-[#0b2419] text-emerald-200 border border-emerald-500/25">Architecture</button>
+          <button data-cat="Controllership" class="post-cat-btn rounded-lg px-3 py-1.5 text-xs font-semibold bg-[#0b2419] text-emerald-200 border border-emerald-500/25">Controllership</button>
+          <button data-cat="Career" class="post-cat-btn rounded-lg px-3 py-1.5 text-xs font-semibold bg-[#0b2419] text-emerald-200 border border-emerald-500/25">Career</button>
+        </div>
+
+        <div id="postings-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- New Posting Modal -->
+  <div id="post-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
+    <div class="glass-panel w-full max-w-lg rounded-2xl p-6 space-y-4 border-emerald-400/40">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-bold text-white">Add Posting / Field Note</h3>
+        <button id="close-post-modal" class="rounded-lg px-2 py-1 text-sm text-emerald-300 hover:bg-emerald-500/15">✕</button>
+      </div>
+      <form id="post-form" class="space-y-3">
+        <div>
+          <label for="post-title" class="block text-xs font-semibold text-emerald-200 mb-1">Title</label>
+          <input id="post-title" required type="text" placeholder="e.g., Automating ASC 350-40 Capitalization Controls" class="w-full rounded-xl border border-emerald-500/30 bg-[#06150e] px-3 py-2 text-sm text-white focus:border-emerald-400 focus:outline-none" />
+        </div>
+        <div>
+          <label for="post-category" class="block text-xs font-semibold text-emerald-200 mb-1">Category</label>
+          <select id="post-category" class="w-full rounded-xl border border-emerald-500/30 bg-[#06150e] px-3 py-2 text-sm text-white focus:border-emerald-400 focus:outline-none">
+            <option value="Architecture">Architecture</option>
+            <option value="Controllership">Controllership</option>
+            <option value="Career">Career</option>
+          </select>
+        </div>
+        <div>
+          <label for="post-body" class="block text-xs font-semibold text-emerald-200 mb-1">Summary</label>
+          <textarea id="post-body" required rows="4" placeholder="Write your posting or technical takeaway..." class="w-full rounded-xl border border-emerald-500/30 bg-[#06150e] px-3 py-2 text-sm text-white focus:border-emerald-400 focus:outline-none"></textarea>
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" id="cancel-post-modal" class="rounded-xl border border-emerald-500/30 px-4 py-2 text-xs font-semibold text-emerald-200 hover:bg-emerald-500/10">Cancel</button>
+          <button type="submit" class="rounded-xl bg-emerald-400 px-4 py-2 text-xs font-bold text-[#06150e] hover:bg-emerald-300">Publish Note</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden rounded-xl bg-emerald-400 px-4 py-2.5 text-xs font-bold text-[#06150e] shadow-xl"></div>
+
+  <script>
+    const EXPERIENCES = [
+      {
+        id: 'jpmc-pxt',
+        company: 'JPMorgan Chase & Co.',
+        location: 'Columbus, OH',
+        role: 'Senior Associate — CCB PXT Planning & Analysis',
+        dates: '2025 – Present',
+        tags: ['controllership', 'automation'],
+        badges: ['ASC 350-40', 'Software Cap', 'Controls'],
+        bullets: [
+          'Lead planning, analysis, and accounting controls for capitalization and amortization of internally developed software (ASC 350-40).',
+          'Build automated reconciliations and data-validation pipelines using Python, SQL, and Databricks.'
+        ]
+      },
+      {
+        id: 'jpmc-treasury',
+        company: 'JPMorgan Chase & Co.',
+        location: 'Columbus, OH',
+        role: 'CCB Treasury Liquidity Controller',
+        dates: '2022 – 2025',
+        tags: ['controllership', 'liquidity'],
+        badges: ['FR 2052a', 'US LCR / NSFR', '10-Q'],
+        bullets: [
+          'Owned regulatory liquidity reporting and controls across FR 2052a, US LCR, US NSFR, ILST, G-SIB STWF, and Form 10-Q disclosures.',
+          'Evaluated qualitative modeling stress assumptions and LRI data quality remediation.'
+        ]
+      },
+      {
+        id: 'aep',
+        company: 'American Electric Power',
+        location: 'Columbus, OH',
+        role: 'Senior Accountant',
+        dates: '2018 – 2022',
+        tags: ['controllership', 'liquidity'],
+        badges: ['SEC / GAAP', 'M&A Purchase Accounting', 'NERC'],
+        bullets: [
+          'Executed large-project purchase accounting to onboard the Sempra Renewables acquisition.',
+          'Managed general ledger close, account reconciliations, SEC regulated reporting, FASB/GAAP disclosures, and NERC compliance.',
+          'Created processes, training, and implementation playbooks for accounting outsourcing to Accenture.'
+        ]
+      },
+      {
+        id: 'vance',
+        company: 'Vance Outdoors Inc.',
+        location: 'Obetz, OH',
+        role: 'Staff Accountant',
+        dates: '2017 – 2018',
+        tags: ['controllership', 'automation'],
+        badges: ['Cash Controls', 'ERP Integration'],
+        bullets: [
+          'Managed daily cash-to-sales reconciliations, cash requirement reporting, and intercompany entries.',
+          'Led inventory and sales system software integration and data processing.'
+        ]
+      },
+      {
+        id: 'moneycraft',
+        company: 'Moneycraft LLC',
+        location: 'Columbus, OH',
+        role: 'Owner',
+        dates: '2016 – 2024',
+        tags: ['controllership'],
+        badges: ['Real Estate', 'Operations'],
+        bullets: [
+          'Directed residential housing acquisition, rehabilitation budgeting, and property operations.'
+        ]
+      },
+      {
+        id: 'oea',
+        company: 'Ohio Education Association',
+        location: 'Columbus, OH',
+        role: 'Staff Accountant II',
+        dates: '2013 – 2016',
+        tags: ['controllership', 'automation'],
+        badges: ['AR', 'System Integration'],
+        bullets: [
+          'Served as membership department accountant coordinating billing, AR receipts, and membership software-to-GL integration.'
+        ]
+      },
+      {
+        id: 'beanstalk',
+        company: 'Beanstalk CFO Group',
+        location: 'Columbus, OH',
+        role: 'Staff Accountant',
+        dates: '2013',
+        tags: ['controllership'],
+        badges: ['Client Accounting'],
+        bullets: [
+          'Delivered full-cycle bookkeeping and general accounting for multiple SME clients.'
+        ]
+      },
+      {
+        id: 'odw',
+        company: 'ODW Logistics, Inc.',
+        location: 'Columbus, OH',
+        role: 'Accounting Representative',
+        dates: '2011 – 2012',
+        tags: ['controllership'],
+        badges: ['Multi-Entity AR'],
+        bullets: [
+          'Managed accounts receivable for ODW and five subsidiary companies, plus full-spectrum SME accounting for Dist Trans.'
+        ]
+      },
+      {
+        id: 'fiserv',
+        company: 'Fiserv',
+        location: 'Dublin, OH',
+        role: 'Customer Solutions Associate',
+        dates: '2009 – 2011',
+        tags: ['liquidity'],
+        badges: ['Payments', 'Investigations'],
+        bullets: [
+          'Handled customer-facing online bill payment inquiries and claims investigation.'
+        ]
+      }
+    ];
+
+    const SKILLS = [
+      {
+        group: 'Accounting & Regulatory',
+        items: ['US GAAP & IFRS', 'ASC 350-40', 'SEC 10-Q Reporting', 'FR 2052a / LCR / NSFR', 'SOX & Automated Controls', 'Purchase Accounting', 'Cash Forecasting']
+      },
+      {
+        group: 'Engineering & AI Workflows',
+        items: ['Python', 'SQL', 'Databricks', 'PowerShell', 'VBA & Power Query M', 'Power BI', 'Next.js / TypeScript', 'Human-in-the-Loop AI Auditing']
+      },
+      {
+        group: 'ERP & Enterprise Systems',
+        items: ['SAP', 'Oracle', 'PeopleSoft', 'Sage', 'QuickBooks', 'Great Plains', 'Peachtree']
+      }
+    ];
+
+    const ARCH_LAYERS = [
+      {
+        id: 'client',
+        title: '1. Mobile & Web Client',
+        subtitle: 'Next.js + Capacitor iOS & Android',
+        summary: 'Single unified React/Next.js codebase wrapped via Capacitor for native iOS TestFlight and Google Play Android bundles (.aab).',
+        specs: [
+          'Real-time OrbitRoom collaborative feed with plain-text & Markdown rendering.',
+          'Listen / CopyMD actions, multi-speaker handle attribution, and Apple-compliant multi-step account deletion.',
+          'v0.69.9 Store Prep completed; v0.70 staged for App Store & Google Play.'
+        ]
+      },
+      {
+        id: 'api',
+        title: '2. Orbit API Orchestrator',
+        subtitle: 'src/app/api/orbit/run/route.ts',
+        summary: 'Server-side routing engine coordinating human directional prompts and parallel AI agent hops in a shared room context.',
+        specs: [
+          'Deterministic hop attribution (e.g., @Gemini, @Groq, @Claude, @OpenAI) with configurable routing weights.',
+          'Silent usage_logs telemetry for cost, latency, and auditability.',
+          'Zero client-side key exposure—all model calls execute server-side.'
+        ]
+      },
+      {
+        id: 'vault',
+        title: '3. Security & Encrypted Vault',
+        subtitle: 'Supabase Vault BYOKey (ESSV)',
+        summary: 'Enterprise-grade Bring-Your-Own-Key architecture isolating user API credentials inside encrypted server-side storage.',
+        specs: [
+          'API keys are auto-detected by provider and encrypted at rest in Supabase Vault.',
+          'Keys only execute inside rooms where the authenticated owner is present.',
+          'Built with controllership-grade access boundaries and audit logging.'
+        ]
+      },
+      {
+        id: 'models',
+        title: '4. Multi-Model AI Nodes',
+        subtitle: 'Gemini • Claude • OpenAI • Groq • OpenRouter',
+        summary: 'Model-agnostic node hub allowing users to pair frontier reasoning models with ultra-low-latency speed nodes in one thread.',
+        specs: [
+          'Supports custom per-node system personas and instructions.',
+          'Enables cross-model verification—comparing reasoning outputs against ground truth.',
+          'Directly mirrors human-in-the-loop AI auditing methodology.'
+        ]
+      }
+    ];
+
+    const DEFAULT_POSTS = [
+      {
+        id: 'post-1',
+        title: 'Why Finance Controllers Should Build Production Software',
+        category: 'Career',
+        date: '2026-12-12',
+        body: 'Anyone can put "AI enthusiast" on a resume. Shipping GyroSynk LLC—with an Ohio LLC, D-U-N-S, USPTO filing, encrypted Supabase Vault, and mobile app store builds—proves end-to-end systems thinking, security controls, and execution.'
+      },
+      {
+        id: 'post-2',
+        title: 'ASC 350-40 & Automated Controls at Scale',
+        category: 'Controllership',
+        date: '2026-12-10',
+        body: 'Software capitalization and amortization require clean boundaries between preliminary project stages, application development, and post-implementation. Automated Python/SQL checks eliminate manual reconciliation drift.'
+      },
+      {
+        id: 'post-3',
+        title: 'Designing Server-Side BYOKey Isolation in Supabase Vault',
+        category: 'Architecture',
+        date: '2026-12-08',
+        body: 'In multi-model AI rooms, credential isolation is non-negotiable. Encrypting keys server-side and scoping execution strictly to authenticated room sessions applies financial controllership principles to AI infrastructure.'
+      }
+    ];
+
+    let state = {
+      activeTab: 'finworld',
+      focus: 'all',
+      search: '',
+      expandedRoles: new Set(),
+      archSearch: '',
+      expandedArch: new Set(),
+      postCategory: 'all',
+      posts: [...DEFAULT_POSTS]
+    };
+
+    try {
+      const savedPosts = localStorage.getItem('adammoneyhon_posts');
+      if (savedPosts) {
+        const parsed = JSON.parse(savedPosts);
+        if (Array.isArray(parsed) && parsed.length) state.posts = parsed;
+      }
+    } catch (e) {}
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add('hidden'), 2400);
+    }
+
+    function copyEmail() {
+      const email = 'adam.moneyhon@gmail.com';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(() => showToast('Copied adam.moneyhon@gmail.com')).catch(() => showToast(email));
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = email;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast('Copied adam.moneyhon@gmail.com');
+      }
+    }
+
+    function switchTab(tab) {
+      state.activeTab = tab;
+      ['finworld', 'techflex', 'enjoyments'].forEach(t => {
+        document.getElementById('view-' + t).classList.toggle('hidden', t !== tab);
+      });
+      document.querySelectorAll('.pillar-btn').forEach(btn => {
+        const active = btn.dataset.tab === tab;
+        const titleEl = btn.querySelector('.pillar-title');
+        const arrowEl = btn.querySelector('.pillar-arrow');
+        const subEl = btn.querySelector('.pillar-sub');
+        if (active) {
+          btn.className = 'pillar-btn text-left rounded-2xl p-4 transition border bg-white/15 border-white shadow-[0_0_24px_rgba(255,255,255,0.16)]';
+          if (titleEl) { titleEl.classList.add('text-white'); titleEl.classList.remove('text-[#6ee7b7]'); }
+          if (arrowEl) { arrowEl.classList.add('text-white'); arrowEl.classList.remove('text-emerald-300'); }
+          if (subEl) { subEl.classList.add('text-white/85'); subEl.classList.remove('text-emerald-100/80'); }
+        } else {
+          btn.className = 'pillar-btn text-left rounded-2xl p-4 transition border bg-emerald-500/15 border-emerald-500/35 hover:border-emerald-400/70';
+          if (titleEl) { titleEl.classList.add('text-[#6ee7b7]'); titleEl.classList.remove('text-white'); }
+          if (arrowEl) { arrowEl.classList.add('text-emerald-300'); arrowEl.classList.remove('text-white'); }
+          if (subEl) { subEl.classList.add('text-emerald-100/80'); subEl.classList.remove('text-white/85'); }
+        }
+      });
+    }
+
+    function renderResume() {
+      const q = state.search.trim().toLowerCase();
+      const filtered = EXPERIENCES.filter(exp => {
+        const focusOk = state.focus === 'all' || exp.tags.includes(state.focus);
+        if (!focusOk) return false;
+        if (!q) return true;
+        const hay = [exp.company, exp.role, exp.location, ...exp.badges, ...exp.bullets].join(' ').toLowerCase();
+        return hay.includes(q);
+      });
+
+      const matchEl = document.getElementById('resume-match-count');
+      if (matchEl) {
+        if (q) {
+          matchEl.textContent = `Showing ${filtered.length} of ${EXPERIENCES.length} roles matching "${state.search.trim()}"`;
+          matchEl.classList.remove('hidden');
+        } else {
+          matchEl.textContent = '';
+          matchEl.classList.add('hidden');
+        }
+      }
+
+      const list = document.getElementById('experience-list');
+      if (!filtered.length) {
+        list.innerHTML = `<div class="glass-panel rounded-2xl p-6 text-sm text-emerald-200/80">No roles match that filter. Try clearing the search or switching focus.</div>`;
+      } else {
+        list.innerHTML = filtered.map(exp => {
+          const isOpen = state.expandedRoles.has(exp.id);
+          return `
+            <article class="glass-panel rounded-2xl p-4 sm:p-5 transition hover:border-emerald-400/45">
+              <button type="button" data-role-id="${exp.id}" class="role-toggle w-full text-left flex items-start justify-between gap-3">
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="text-base font-bold text-white">${exp.role}</h3>
+                    <span class="text-xs font-semibold text-emerald-300">${exp.dates}</span>
+                  </div>
+                  <p class="text-xs text-emerald-200/80 mt-0.5">${exp.company} • ${exp.location}</p>
+                  <div class="flex flex-wrap gap-1.5 mt-2">
+                    ${exp.badges.map(b => `<span class="rounded-md bg-emerald-500/15 border border-emerald-400/25 px-2 py-0.5 text-[11px] font-medium text-emerald-200">${b}</span>`).join('')}
+                  </div>
+                </div>
+                <span class="text-emerald-300 text-sm font-bold shrink-0 mt-1">${isOpen ? '−' : '+'}</span>
+              </button>
+              <div class="${isOpen ? 'mt-3 pt-3 border-t border-emerald-500/15' : 'hidden'}">
+                <ul class="list-disc pl-5 space-y-1.5 text-sm text-emerald-100/90">
+                  ${exp.bullets.map(b => `<li>${b}</li>`).join('')}
+                </ul>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      const skillsEl = document.getElementById('skills-container');
+      skillsEl.innerHTML = SKILLS.map(group => `
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-emerald-300 mb-2">${group.group}</h3>
+          <div class="flex flex-wrap gap-1.5">
+            ${group.items.map(item => {
+              const hit = q && item.toLowerCase().includes(q);
+              return `<span class="rounded-lg px-2.5 py-1 text-xs font-medium border ${hit ? 'bg-emerald-400 text-[#06150e] border-emerald-300 font-bold' : 'bg-[#06150e]/80 text-emerald-100 border-emerald-500/20'}">${item}</span>`;
+            }).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderArchitecture() {
+      const q = state.archSearch.trim().toLowerCase();
+      const filtered = ARCH_LAYERS.filter(layer => {
+        if (!q) return true;
+        const hay = [layer.title, layer.subtitle, layer.summary, ...layer.specs].join(' ').toLowerCase();
+        return hay.includes(q);
+      });
+
+      const matchEl = document.getElementById('arch-match-count');
+      if (matchEl) {
+        if (q) {
+          matchEl.textContent = `Showing ${filtered.length} of ${ARCH_LAYERS.length} layers matching "${state.archSearch.trim()}"`;
+          matchEl.classList.remove('hidden');
+        } else {
+          matchEl.textContent = '';
+          matchEl.classList.add('hidden');
+        }
+      }
+
+      const listEl = document.getElementById('arch-layers-list');
+      if (!filtered.length) {
+        listEl.innerHTML = `<div class="glass-panel rounded-2xl p-6 text-sm text-emerald-200/80">No architecture layers match that search.</div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(layer => {
+        const isOpen = state.expandedArch.has(layer.id);
+        return `
+          <article class="glass-panel rounded-2xl p-4 sm:p-5 transition hover:border-emerald-400/45">
+            <button type="button" data-arch-id="${layer.id}" class="arch-toggle w-full text-left flex items-start justify-between gap-3">
+              <div>
+                <h3 class="text-base sm:text-lg font-bold text-white">${layer.title}</h3>
+                <div class="text-xs sm:text-sm font-medium text-emerald-300 mt-0.5">${layer.subtitle}</div>
+              </div>
+              <span class="text-emerald-300 text-lg font-bold leading-none select-none shrink-0">${isOpen ? '−' : '+'}</span>
+            </button>
+            ${isOpen ? `
+              <div class="mt-4 pt-3 border-t border-emerald-500/15 space-y-3">
+                <p class="text-sm text-emerald-100/90 leading-relaxed">${layer.summary}</p>
+                <ul class="space-y-2 text-sm text-emerald-100/90">
+                  ${layer.specs.map(s => `<li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">•</span><span>${s}</span></li>`).join('')}
+                </ul>
+              </div>
+            ` : ''}
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderPostings() {
+      const grid = document.getElementById('postings-grid');
+      const items = state.posts.filter(p => state.postCategory === 'all' || p.category === state.postCategory);
+      grid.innerHTML = items.map(post => `
+        <article class="glass-panel rounded-2xl p-5 flex flex-col justify-between space-y-3 hover:border-emerald-400/45 transition">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between text-xs">
+              <span class="rounded-full bg-emerald-500/15 border border-emerald-400/30 px-2.5 py-0.5 font-semibold text-emerald-200">${post.category}</span>
+              <span class="text-emerald-300/75">${post.date}</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">${post.title}</h3>
+            <p class="text-sm text-emerald-100/85 leading-relaxed">${post.body}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderResume();
+      renderArchitecture();
+      renderPostings();
+
+      document.getElementById('pillar-nav').addEventListener('click', e => {
+        const btn = e.target.closest('.pillar-btn');
+        if (btn) switchTab(btn.dataset.tab);
+      });
+
+      document.getElementById('header-email-btn').addEventListener('click', copyEmail);
+
+
+
+      document.getElementById('resume-search').addEventListener('input', e => {
+        state.search = e.target.value;
+        renderResume();
+      });
+
+      document.getElementById('experience-list').addEventListener('click', e => {
+        const btn = e.target.closest('.role-toggle');
+        if (!btn) return;
+        const id = btn.dataset.roleId;
+        if (state.expandedRoles.has(id)) state.expandedRoles.delete(id);
+        else state.expandedRoles.add(id);
+        renderResume();
+      });
+
+      document.getElementById('toggle-all-roles').addEventListener('click', () => {
+        if (state.expandedRoles.size === EXPERIENCES.length) {
+          state.expandedRoles.clear();
+        } else {
+          state.expandedRoles = new Set(EXPERIENCES.map(e => e.id));
+        }
+        renderResume();
+      });
+
+      document.getElementById('arch-layers-list').addEventListener('click', e => {
+        const btn = e.target.closest('.arch-toggle');
+        if (!btn) return;
+        const id = btn.dataset.archId;
+        if (state.expandedArch.has(id)) state.expandedArch.delete(id);
+        else state.expandedArch.add(id);
+        renderArchitecture();
+      });
+
+      document.getElementById('toggle-all-arch').addEventListener('click', () => {
+        if (state.expandedArch.size === ARCH_LAYERS.length) {
+          state.expandedArch.clear();
+        } else {
+          state.expandedArch = new Set(ARCH_LAYERS.map(l => l.id));
+        }
+        renderArchitecture();
+      });
+
+      document.getElementById('arch-search').addEventListener('input', e => {
+        state.archSearch = e.target.value;
+        renderArchitecture();
+      });
+
+      document.getElementById('post-category-filters').addEventListener('click', e => {
+        const btn = e.target.closest('.post-cat-btn');
+        if (!btn) return;
+        state.postCategory = btn.dataset.cat;
+        document.querySelectorAll('.post-cat-btn').forEach(b => {
+          const active = b.dataset.cat === state.postCategory;
+          b.className = active
+            ? 'post-cat-btn rounded-lg px-3 py-1.5 text-xs font-semibold bg-emerald-400 text-[#06150e]'
+            : 'post-cat-btn rounded-lg px-3 py-1.5 text-xs font-semibold bg-[#0b2419] text-emerald-200 border border-emerald-500/25';
+        });
+        renderPostings();
+      });
+
+      const modal = document.getElementById('post-modal');
+      const closeModal = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); };
+      document.getElementById('open-post-modal').addEventListener('click', () => {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      });
+      document.getElementById('close-post-modal').addEventListener('click', closeModal);
+      document.getElementById('cancel-post-modal').addEventListener('click', closeModal);
+
+      document.getElementById('post-form').addEventListener('submit', e => {
+        e.preventDefault();
+        const title = document.getElementById('post-title').value.trim();
+        const category = document.getElementById('post-category').value;
+        const body = document.getElementById('post-body').value.trim();
+        if (!title || !body) return;
+        state.posts.unshift({
+          id: 'post-' + Date.now(),
+          title,
+          category,
+          date: '2026-12-12',
+          body
+        });
+        try { localStorage.setItem('adammoneyhon_posts', JSON.stringify(state.posts)); } catch (err) {}
+        e.target.reset();
+        closeModal();
+        renderPostings();
+        showToast('Posting added to adammoneyhon.com preview');
+      });
+    });
+  </script>
+</body>
+</html>
