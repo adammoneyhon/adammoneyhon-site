@@ -236,12 +236,12 @@
 
           <div class="glass-panel rounded-2xl p-5 flex flex-col justify-between space-y-4 border-emerald-400/35">
             <div class="space-y-2">
-              <div class="flex items-center justify-between">
-                <h3 class="text-lg font-bold text-white">Google Play Store</h3>
-                <span class="rounded-full bg-emerald-400/20 px-2.5 py-0.5 text-xs font-semibold text-emerald-200">v0.70 Launch Prep</span>
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-lg font-bold text-white">App Store &amp; Google Play</h3>
+                <span class="rounded-full bg-emerald-400/20 px-2.5 py-0.5 text-xs font-semibold text-emerald-200 shrink-0">In Review • v0.70</span>
               </div>
               <p class="text-sm text-emerald-100/80">
-                Android App Bundle (`.aab`) signed and staged for Google Play Organization release, paired with Capacitor iOS TestFlight packaging.
+                iOS App Store build (.ipa) submitted and under Apple review, paired with a signed Android App Bundle (.aab) staged for Google Play Organization release.
               </p>
             </div>
             <div class="flex flex-wrap items-center gap-3">
@@ -253,7 +253,7 @@
               >
                 Visit gyrosynk.com ↗
               </a>
-              <span class="text-xs text-emerald-300/80">Play Store direct URL linked upon v0.70 approval</span>
+              <span class="text-xs text-emerald-300/80">Direct App Store &amp; Play Store URLs linked upon approval</span>
             </div>
           </div>
         </aside>
@@ -268,7 +268,7 @@
           <h2 class="text-2xl sm:text-3xl font-extrabold leading-tight text-white">Enjoyments</h2>
           <p class="text-sm sm:text-base font-bold text-[#6ee7b7] mt-0.5">Beyond the Ledger</p>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div class="glass-panel rounded-2xl p-5 space-y-2">
             <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">Colorado</span>
             <h3 class="text-lg font-bold text-white">TAVA &amp; High Altitude</h3>
@@ -283,6 +283,14 @@
             <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">Precision &amp; Craft</span>
             <h3 class="text-lg font-bold text-white">Horology, Heritage &amp; Sport</h3>
             <p class="text-sm text-emerald-100/80">Vintage watch collecting, EnglishGermanScottishIrish ancestry, Formula 1, Columbus Crew</p>
+          </div>
+          <div class="glass-panel rounded-2xl p-5 space-y-3">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">Inquiry &amp; Ideas</span>
+              <h3 class="text-lg font-bold text-white mt-0.5">Philosophy</h3>
+            </div>
+            <div id="philosophy-pills" class="flex flex-wrap gap-2"></div>
+            <div id="philosophy-detail" class="hidden rounded-xl bg-[#06150e]/75 border border-emerald-500/25 p-3.5 text-sm text-emerald-100/90"></div>
           </div>
         </div>
       </div>
@@ -353,7 +361,7 @@
         id: 'jpmc-pxt',
         company: 'JPMorgan Chase & Co.',
         location: 'Columbus, OH',
-        role: 'Senior Associate — CCB PXT Planning & Analysis',
+        role: 'Senior Associate, CCB PXT Planning & Analysis',
         dates: '2025 – Present',
         tags: ['controllership', 'automation'],
         badges: ['ASC 350-40', 'Software Cap', 'Controls'],
@@ -366,7 +374,7 @@
         id: 'jpmc-treasury',
         company: 'JPMorgan Chase & Co.',
         location: 'Columbus, OH',
-        role: 'CCB Treasury Liquidity Controller',
+        role: 'Senior Associate, CCB Treasury Liquidity Controller',
         dates: '2022 – 2025',
         tags: ['controllership', 'liquidity'],
         badges: ['FR 2052a', 'US LCR / NSFR', '10-Q'],
@@ -482,7 +490,7 @@
     const ARCH_LAYERS = [
       {
         id: 'client',
-        title: '1. Mobile & Web Client',
+        title: 'Mobile & Web Client',
         subtitle: 'Next.js + Capacitor iOS & Android',
         summary: 'Single unified React/Next.js codebase wrapped via Capacitor for native iOS TestFlight and Google Play Android bundles (.aab).',
         specs: [
@@ -493,7 +501,7 @@
       },
       {
         id: 'api',
-        title: '2. Orbit API Orchestrator',
+        title: 'Orbit API Orchestrator',
         subtitle: 'src/app/api/orbit/run/route.ts',
         summary: 'Server-side routing engine coordinating human directional prompts and parallel AI agent hops in a shared room context.',
         specs: [
@@ -504,7 +512,7 @@
       },
       {
         id: 'vault',
-        title: '3. Security & Encrypted Vault',
+        title: 'Security & Encrypted Vault',
         subtitle: 'Supabase Vault BYOKey (ESSV)',
         summary: 'Enterprise-grade Bring-Your-Own-Key architecture isolating user API credentials inside encrypted server-side storage.',
         specs: [
@@ -515,7 +523,7 @@
       },
       {
         id: 'models',
-        title: '4. Multi-Model AI Nodes',
+        title: 'Multi-Model AI Nodes',
         subtitle: 'Gemini • Claude • OpenAI • Groq • OpenRouter',
         summary: 'Model-agnostic node hub allowing users to pair frontier reasoning models with ultra-low-latency speed nodes in one thread.',
         specs: [
@@ -849,6 +857,85 @@
         renderPostings();
         showToast('Posting added to adammoneyhon.com preview');
       });
+
+      const PHILOSOPHIES = [
+        {
+          id: 'gravitational-ideas',
+          label: 'Gravitational Ideas',
+          subtitle: 'Original Principle',
+          text: 'Ideas carry mass—the greater the weight and truth of an idea, the stronger its pull, drawing deeper thinkers, systems, and collaborators into greater orbits around it'
+        },
+        {
+          id: 'socrates',
+          label: 'Socrates',
+          subtitle: 'Socratic Inquiry',
+          text: 'Testing every assumption through first-principles questioning, intellectual honesty, and verified ground truth rather than surface consensus'
+        },
+        {
+          id: 'kybernetes',
+          label: 'Kybernetes / Cybernetics',
+          subtitle: 'Plato & Norbert Wiener',
+          text: 'The Greek steersman at the helm—using feedback loops, controls, and disciplined systems to keep human judgment in command'
+        },
+        {
+          id: 'stoicism',
+          label: 'Stoicism & Stewardship',
+          subtitle: 'Marcus Aurelius & Seneca',
+          text: 'Acting in good and love, focusing energy on what is yours to steer, and pairing high output with generous giving'
+        },
+        {
+          id: 'alan-watts',
+          label: 'Alan Watts',
+          subtitle: 'Presence & Flow',
+          text: 'Effortless flow (wu wei) and treating life as music rather than a race—staying grounded while building ambitious things'
+        },
+        {
+          id: 'henri-bergson',
+          label: 'Henri Bergson',
+          subtitle: 'Duration & Creative Evolution',
+          text: 'Living time (duration) versus mechanical clock time—valuing intuition, creativity, and lived momentum beyond static rules'
+        },
+        {
+          id: 'david-deutsch',
+          label: 'David Deutsch',
+          subtitle: 'The Beginning of Infinity',
+          text: 'Hard-to-vary explanations, fallibilism, and boundless problem-solving through reason, science, and technology'
+        }
+      ];
+
+      let activePhilId = null;
+      const philPillsEl = document.getElementById('philosophy-pills');
+      const philDetailEl = document.getElementById('philosophy-detail');
+
+      function renderPhilosophy() {
+        if (!philPillsEl || !philDetailEl) return;
+        philPillsEl.innerHTML = PHILOSOPHIES.map(p => {
+          const active = p.id === activePhilId;
+          return `<button type="button" data-phil="${p.id}" class="rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+            active
+              ? 'bg-emerald-400 text-[#06150e]'
+              : 'bg-[#0b2419] text-emerald-200 border border-emerald-500/25 hover:border-emerald-400/50'
+          }">${p.label}</button>`;
+        }).join('');
+
+        const selected = PHILOSOPHIES.find(p => p.id === activePhilId);
+        if (selected) {
+          philDetailEl.classList.remove('hidden');
+          philDetailEl.innerHTML = `<div class="text-xs font-bold uppercase tracking-wider text-emerald-300 mb-1">${selected.subtitle}</div><p>${selected.text}</p>`;
+        } else {
+          philDetailEl.classList.add('hidden');
+          philDetailEl.innerHTML = '';
+        }
+
+        philPillsEl.querySelectorAll('button[data-phil]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const id = btn.getAttribute('data-phil');
+            activePhilId = activePhilId === id ? null : id;
+            renderPhilosophy();
+          });
+        });
+      }
+      renderPhilosophy();
     });
   </script>
 </body>
